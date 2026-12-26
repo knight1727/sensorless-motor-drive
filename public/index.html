@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sensorless motor drive</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/public/style.css">
+</head><body>
+<main>
+  <header><h1>Sensorless motor drive</h1><p class="hint">C controller with a simulated motor</p></header>
+  <section class="set"><h2>Test</h2>
+    <label for="rpm"><span>Speed</span><output id="rpmO"></output></label><input id="rpm" type="range" min="200" max="3000" step="100" value="1500">
+    <label for="load"><span>Full load</span><output id="loadO"></output></label><input id="load" type="range" min="0" max="2" step="0.1" value="0.7">
+    <label for="rs"><span>Winding resistance</span><output id="rsO"></output></label><input id="rs" type="range" min="0.6" max="1.6" step="0.1" value="1">
+    <button id="run" type="button">New rotor position</button></section>
+  <section class="rotor"><h2>Rotor angle</h2><div id="dial"></div><p class="key"><span class="real">Real</span><span class="est">Estimated</span></p></section>
+  <section class="result"><p id="verdict" role="status"></p><p id="sub" class="hint"></p></section>
+  <section class="plot"><h2>Speed</h2><div id="chart"></div></section>
+</main>
+<script type="module" src="/public/app.js"></script>
+</body></html>

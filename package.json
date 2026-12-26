@@ -1,0 +1,9 @@
+{
+  "name": "sensorless-motor-drive",
+  "version": "1.0.0",
+  "description": "Field-oriented control of a PMSM without a position sensor: portable C controller tested against a simulated motor",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "node scripts/build.js", "start": "node scripts/build.js && node scripts/serve.js", "test": "node scripts/build.js && node --test", "experiments": "node scripts/build.js && node scripts/experiments.js" }
+}
